@@ -1,0 +1,33 @@
+[
+    {
+        "usuario": "admin",
+        "password": "admin123",
+        "rol": "Administrador",
+        "nombre": "María López",
+        "id_referencia": 3
+    },
+    {
+        "usuario": "cmendoza",
+        "password": "prof123",
+        "rol": "Docente",
+        "nombre": "Carlos Mendoza",
+        "id_referencia": 2,
+        "cursos": ["Matemáticas", "Física"]
+    },
+    {
+        "usuario": "agarcia",
+        "password": "est123",
+        "rol": "Estudiante",
+        "nombre": "Ana García",
+        "id_referencia": 1
+    },
+    {
+        "usuario": "encargado1",
+        "password": "enc123",
+        "rol": "Encargado",
+        "nombre": "Roberto García",
+        "id_referencia": 1,
+        "estudiante_id": 1,
+        "estudiante_nombre": "Ana García"
+    }
+]

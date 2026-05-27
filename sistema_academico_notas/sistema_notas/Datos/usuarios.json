@@ -1,0 +1,44 @@
+[
+    {
+        "tipo": "Estudiante",
+        "id": 1,
+        "nombre": "Ana",
+        "apellido": "García",
+        "correo": "ana.garcia@colegio.edu",
+        "estado": "activo",
+        "grado": "9° Grado",
+        "historial_academico": "Sin materias reprobadas. Participación en feria científica 2024.",
+        "promedio": 8.5,
+        "observacion": "Estudiante destacada en ciencias.",
+        "matricula": "2024-0001",
+        "extra": "Matemáticas, Ciencias, Historia"
+    },
+    {
+        "tipo": "Docente",
+        "id": 2,
+        "nombre": "Carlos",
+        "apellido": "Mendoza",
+        "correo": "c.mendoza@colegio.edu",
+        "estado": "activo",
+        "grado": "Licenciatura en Matemáticas",
+        "historial_academico": "10 años de experiencia. Capacitación en pedagogía 2023.",
+        "promedio": 9.2,
+        "observacion": "Docente con evaluación excelente.",
+        "matricula": "D-001",
+        "extra": "Matemáticas y Física"
+    },
+    {
+        "tipo": "Administrador",
+        "id": 3,
+        "nombre": "María",
+        "apellido": "López",
+        "correo": "m.lopez@colegio.edu",
+        "estado": "activo",
+        "grado": "Maestría en Administración Educativa",
+        "historial_academico": "Responsable del módulo de inscripciones 2022-2024.",
+        "promedio": 8.0,
+        "observacion": "Administra el sistema desde 2022.",
+        "matricula": "3-Total",
+        "extra": "Dirección Académica"
+    }
+]
